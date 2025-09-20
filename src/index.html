@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>[Park Name]</title>
+    <title>Yellowstone - National Park Service</title>
     <link rel="stylesheet" href="css/style.css" />
     <script type="module" src="js/main.js"></script>
   </head>
@@ -11,40 +11,20 @@
     <p class="disclaimer">
       This is not a real NPS website. It is an educational exercise. If you
       landed here by accident, to find the real website visit
-      <a href="parkUrl">[park name]</a>
+      <a href="https://www.nps.gov/yell/index/html"
+        >Yellowstone National Park</a
+      >
     </p>
     <div class="skip-links" aria-label="short-cut links" role="navigation">
       <ul>
-        <li>
-          <a
-            href="#global-nav-toggle"
-            aria-label="Skip to global NPS navigation"
-            >Skip to global NPS navigation</a
-          >
-        </li>
-        <li>
-          <a href="#local-nav" aria-label="Skip to this park navigation"
-            >Skip to this park navigation</a
-          >
-        </li>
-        <li>
-          <a href="#main" aria-label="Skip to the main content"
-            >Skip to the main content</a
-          >
-        </li>
-        <li>
-          <a
-            href="#park-footer"
-            aria-label="Skip to this park information section"
-            >Skip to this park information section</a
-          >
-        </li>
+        <li><a href="#global-nav-toggle">"Skip to global NPS navigation"</a></li>
+        <li><a href="#local-nav">Skip to this park navigation</a></li>
+        <li><a href="#main">"Skip to the main content"</a></li>
+        <li><a href="#park-footer">l="Skip to this park information section"</a></li>
       </ul>
     </div>
     <header>
-      <section class="global-header">
-        <a href="index.html" class="site-title"
-          ><span class="logo" role="presentation"></span>
+      <section class="global-header"><a href="index.html" class="site-title"><span class="logo" role="presentation"></span>
           <span>National Park Service</span></a
         >
         <div class="global-header__right">
@@ -54,13 +34,12 @@
             </svg>
             <span class="visually-hidden">Search</span>
           </a>
-          <button id="global-nav-toggle">
+          <button id="global-nav-toggle" type="button" aria-expanded="false" aria-controls="local-nav">
             <svg class="icon">
               <use xlink:href="/images/sprite.symbol.svg#menu"></use>
             </svg>
             <span class="visually-hidden">Open</span> Menu
-          </button>
-        </div>
+          </button></div>
         <nav class="global-nav">
           <h2 class="global-nav__section-heading">Explore this Park</h2>
           <ul class="global-nav__list">
@@ -80,7 +59,24 @@
           </ul>
         </nav>
       </section>
-      <section id="park-header">
+
+      <section id="park-header" aria-label="Park masthead">
+        <div class="hero=banner" role="img" aria-label="Thermal feautres at Yellowstone National Park">
+          <img class="hero-banner_image" src="/images/yellowstone-hero.jpg" alt="Geyser steam rising at Yellowstone"/>
+          <div class="hero-banner_subtitle">
+          <a href="#" class="hero-banner_title">Yellowstone</a>
+          <p class="hero-banner_subtitle">
+            <span>National Park</span>
+            <span class="hero-banner_locations">Idaho * Montana * Wyoming</span>
+          </p>
+        </div>
+      </div>
+
+
+
+
+
+      <!-- <section id="park-header">
         <a href="#">
           <span>Info</span>
           <svg class="icon" role="presentation" focusable="false">
@@ -90,7 +86,7 @@
         <svg class="icon" role="presentation" focusable="false">
           <use xlink:href="/images/sprite.symbol.svg#alert"></use>
         </svg>
-      </section>
+      </section> -->
     </header>
     <main id="main"></main>
     <footer id="park-footer"></footer>
